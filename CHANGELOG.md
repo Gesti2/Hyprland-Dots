@@ -10,6 +10,7 @@
   - Closing it at the lock screen left the panel on behind the lid
   - Both lid binds in `user_laptops.lua` now pass `{ locked = true }`
   - Existing installs keep their copy: add `{ locked = true }` by hand
+  - PR: [#176](https://github.com/LinuxBeginnings/Hyprland-Dots/pull/176)
 
 - The Waybar preview no longer truncates the end of the bar
   - The strip squeezed every pill below its text to fit the card
