@@ -4,6 +4,13 @@
 
 ## Fixed:
 
+- The laptop panel now follows the lid while the screen is locked
+  - Hyprland ignores binds without `locked` while hyprlock holds the session
+  - Opening the lid at the lock screen, e.g. on wake, left the panel dark
+  - Closing it at the lock screen left the panel on behind the lid
+  - Both lid binds in `user_laptops.lua` now pass `{ locked = true }`
+  - Existing installs keep their copy: add `{ locked = true }` by hand
+
 - The Waybar preview no longer truncates the end of the bar
   - The strip squeezed every pill below its text to fit the card
   - The right end read as cut off, and only six modules per group showed
